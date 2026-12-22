@@ -28,24 +28,17 @@
 
   Email：wangjh@turingbook.com
 
-- **张霞**
-
-  微信/QQ：1069960962
-
-  Email：zhangx@turingbook.com
-
-- **陈兴璐**
-
-  微信：chengxinlu
-
-  Email：chenxl@turingbook.com
-
 - **英子**
 
   微信：yingzi-free
 
   Email：liumy@turingbook.com
 
+- **小5**
+
+  Email：wurx@turingbook.com
+
+  
 **3. 通过图灵教育官方微信与微博联系**
 
 - 我们的官方微信账号：图灵教育（turingbooks）
