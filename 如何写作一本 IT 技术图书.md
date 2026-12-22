@@ -122,18 +122,6 @@
 
   Email：wangjh@turingbook.com
 
-- **张霞**
-
-  微信/QQ：1069960962
-
-  Email：zhangx@turingbook.com
-
-- **陈兴璐**
-
-  微信：chengxinlu
-
-  Email：chenxl@turingbook.com
-
 - **英子**
 
   微信：yingzi-free
